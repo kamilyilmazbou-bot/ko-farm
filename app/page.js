@@ -114,7 +114,7 @@ export default function Home() {
                 <strong>{formatM(results.genie24h)} M</strong>
               </div>
               <div className="farm-line">
-                <div><span>Genie Hammer</span><small>2 paket × {formatM(results.hammer)} M</small></div>
+                <div><span>Genie Hammer x 2</span><small>1 paket = {formatM(results.hammer)} M</small></div>
                 <strong>{formatM(results.hammer * 2)} M</strong>
               </div>
               <div className="farm-total">
