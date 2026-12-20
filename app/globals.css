@@ -39,3 +39,24 @@ h1 span { color: var(--mint); }
 .live i { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
 .bottom-note { margin: 17px 0 0; color: #667582; font-size: 11px; text-align: center; }
 @media (max-width: 520px) { .page-shell { justify-content: flex-start; padding: 28px 13px; } .calculator { padding: 25px 18px; border-radius: 20px; } .inputs { grid-template-columns: 1fr; gap: 12px; } .header { margin-bottom: 25px; } .results-heading { margin-top: 29px; } .product-card { padding: 12px; } .icon-frame { flex-basis: 48px; width: 48px; height: 48px; } }
+
+/* Two-column calculator and daily farm summary */
+.content-grid { width: min(100%, 1120px); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr); align-items: stretch; gap: 18px; }
+.content-grid .calculator { width: 100%; }
+.farm-panel { padding: 38px; border: 1px solid var(--line); border-radius: 25px; background: linear-gradient(145deg, rgba(22, 32, 40, .97), rgba(13, 20, 27, .98)); box-shadow: 0 28px 90px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.035); }
+.farm-header { margin-bottom: 30px; }
+.farm-header h2 { margin: 8px 0 0; font: 600 23px 'Space Grotesk', sans-serif; letter-spacing: -.035em; }
+.farm-header p { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.duration-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: -2px 2px 13px; padding: 11px 13px; border: 1px solid rgba(124,227,189,.16); border-radius: 11px; background: rgba(124,227,189,.055); color: #c5d8d1; font-size: 12px; }
+.duration-row strong { color: var(--mint); font: 700 15px 'Space Grotesk', sans-serif; white-space: nowrap; }
+.farm-line { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+.farm-line div { display: flex; flex-direction: column; gap: 5px; }
+.farm-line span { font-size: 13px; font-weight: 600; }
+.farm-line small { color: var(--muted); font-size: 11px; }
+.farm-line > strong { color: #dce9e4; font: 600 17px 'Space Grotesk', sans-serif; white-space: nowrap; }
+.farm-total { margin-top: 24px; padding: 20px; border: 1px solid rgba(124,227,189,.25); border-radius: 16px; background: linear-gradient(120deg, rgba(124,227,189,.12), rgba(124,227,189,.035)); }
+.farm-total > span { color: var(--mint); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.farm-total > strong { display: block; margin-top: 9px; color: var(--mint); font: 700 clamp(30px, 4vw, 39px) 'Space Grotesk', sans-serif; letter-spacing: -.05em; }
+.farm-total small { font-size: 16px; }
+.farm-note { margin: 18px 0 0; color: #71818e; font-size: 11px; line-height: 1.6; }
+@media (max-width: 850px) { .page-shell { justify-content: flex-start; padding-top: 28px; } .content-grid { grid-template-columns: 1fr; max-width: 570px; } .farm-panel { padding: 28px; } }
