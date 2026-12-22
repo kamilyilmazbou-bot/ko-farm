@@ -17,7 +17,7 @@ function formatM(value) {
 
 export default function Home() {
   const [cashPrice, setCashPrice] = useState('237,5');
-  const [gbPrice, setGbPrice] = useState('1100');
+  const [gbPrice, setGbPrice] = useState('800');
 
   const results = useMemo(() => {
     const cash = Number(cashPrice.replace(',', '.'));
